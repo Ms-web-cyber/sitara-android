@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sitara_bg">#051214</color>
+    <color name="sitara_panel">#071A1C</color>
+    <color name="sitara_accent">#78FFE2</color>
+    <color name="sitara_ink">#E8FFFA</color>
+    <color name="ic_launcher_background">#051214</color>
+</resources>

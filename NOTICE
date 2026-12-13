@@ -1,0 +1,21 @@
+SITARA
+Copyright (C) 2026 Sitara contributors
+
+This application is an independent reimplementation of the interaction ideas
+described in the Roamies project (https://github.com/KenKaiii/Roamies), which is
+licensed under the GNU Affero General Public License v3.0.
+
+No Roamies source code, assets, artwork, audio, fonts or characters were copied
+into this project. Sitara was written from a written feature specification; the
+shared elements are high-level concepts (a local-first AI companion, a glowing
+dot-matrix orb, reminder and memory features) and a general visual direction
+(deep teal background, mint accent), which are not copyrightable expression.
+
+Roamies is the work of KenKai and contributors. If you are a rights holder and
+believe this project crosses that line, please open an issue and we will remove
+or rework the offending part promptly.
+
+--------------------------------------------------------------------------
+
+Third-party components used by Sitara are listed in THIRD_PARTY_NOTICES.md,
+each under its own license.

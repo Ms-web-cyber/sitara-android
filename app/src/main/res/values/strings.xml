@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SITARA</string>
+    <string name="notif_channel_reminders">Reminders</string>
+    <string name="notif_channel_reminders_desc">One-time and repeating reminders</string>
+    <string name="notif_channel_routines">Routines</string>
+    <string name="notif_channel_routines_desc">Background routine results</string>
+    <string name="notif_channel_agents">Agents</string>
+    <string name="notif_channel_agents_desc">Background agent activity</string>
+</resources>
