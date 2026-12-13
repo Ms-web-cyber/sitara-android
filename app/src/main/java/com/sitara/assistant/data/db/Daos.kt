@@ -141,7 +141,7 @@ interface ProviderDao {
     fun observeDefault(): Flow<ProviderEntity?>
 
     @Query("SELECT * FROM providers ORDER BY isDefault DESC, name ASC LIMIT 1")
-    suspend fun default(): ProviderEntity?
+    suspend fun defaultProvider(): ProviderEntity?
 
     @Query("SELECT * FROM providers WHERE id = :id")
     suspend fun get(id: String): ProviderEntity?

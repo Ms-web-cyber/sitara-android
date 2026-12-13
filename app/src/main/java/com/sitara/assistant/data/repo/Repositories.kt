@@ -189,7 +189,7 @@ class ProviderRepository(
     val items = dao.observeAll()
     val defaultFlow = dao.observeDefault()
 
-    suspend fun default(): ProviderEntity? = dao.default()
+    suspend fun default(): ProviderEntity? = dao.defaultProvider()
 
     suspend fun get(id: String): ProviderEntity? = dao.get(id)
 
