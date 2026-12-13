@@ -11,6 +11,15 @@ koi silent telemetry nahi.
 > glow, dot-matrix companion orb. Roamies ka koi code ya asset copy nahi kiya gaya;
 > Sitara ek independent reimplementation hai. Details: `NOTICE`.
 
+## Download
+
+Ready APK (debug-signed, sideload ke liye):
+
+**[⬇ Sitara v1.0.0 APK](https://github.com/Ms-web-cyber/sitara-android/releases/latest)**
+
+Har `main` push pe GitHub Actions fresh debug APK build karta hai
+(`Build APK` workflow). APK artifacts run page pe bhi milte hain.
+
 ---
 
 ## Kya hai, kya nahi
